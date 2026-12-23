@@ -1,10 +1,5 @@
 <img  src="https://github.com/RogerMo01/RogerMo01/blob/main/resources/cover.png" style="width:100%;"/>
 
-<p align="center"> 
-  Visitor count<br>
-  <img src="https://profile-counter.glitch.me/RogerMo01/count.svg" />
-</p>
-
 
 
 
